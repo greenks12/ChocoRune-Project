@@ -1,0 +1,94 @@
+/* Full-width inputs */
+input[type=user], input[type=password] {
+    width: 20%; /* Adjust width as needed */
+    padding: 0.454vw 1vw;
+    margin: 0.6vw auto; /* Center the input */
+    display: block; /* Change to block to center the border */
+    border: 0.1vw solid #ccc;
+    box-sizing: border-box;
+    background-color: #D9D9D9;
+    border-radius: 3vw;
+}
+
+/* Set Transparent ของข้อความใน border แต่ยังคง require อยู่ */
+input[type=user]::-webkit-input-placeholder, input[type=password]::-webkit-input-placeholder {
+    color: transparent;
+}
+
+input[type=user]:-moz-placeholder, input[type=password]:-moz-placeholder {
+    color: transparent;
+}
+
+input[type=text]::-moz-placeholder, input[type=password]::-moz-placeholder {
+    color: transparent;
+}
+
+input[type=text]:-ms-input-placeholder, input[type=password]:-ms-input-placeholder {
+    color: transparent;
+}
+
+/* Set a style for all buttons */
+button {
+    background-color: #000000;
+    color: white;
+    margin-top: 10vw;
+    padding: 0.65vw 1vw;
+    border: none;
+    font-size: 1vw;
+    font-weight: 100%;
+    cursor: pointer;
+    width: 10%;
+    border-radius: 30vw;
+    margin: 0 auto 1vw auto; /* Center the button with space below */
+}
+
+/* Add a hover effect for buttons */
+button:hover {
+    opacity: 0.8;
+}
+
+.imgcontainer{
+    margin-top: 5vw;
+    margin-bottom: 6vw;
+}
+
+/* Extra style for the back button */
+.cancelbtn {
+    width: 10%;
+    padding: 0.65vw 1vw;
+    font-size: 1vw;
+    font-weight: 100%;
+    color: #000000;
+    background-color: #AFAFAF;
+    cursor: pointer;
+    border-radius: 30vw;
+    margin: 0 auto; /* Center the button */
+}
+
+/* ช่องว่าระหว่าง Username กับ Password Border */
+.inbox{
+    margin-top: 1vw;
+}
+
+/* Add padding to containers */
+.container {
+    display: flex;
+    flex-direction: column;
+    text-align: center; /* Center the buttons */
+    margin-bottom: 5vw;
+}
+/* Word of Username and Password ที่อยู่ Above Border */
+.container label {
+    margin-left: -15vw;
+    font-size: 0.8vw;
+}
+
+.chocobar{
+    opacity: 10%;
+    margin: 0vw auto;
+    position: absolute;
+    top: 26vw; /* Move .chocobar down by 39vb */
+    left: 15vw;
+    margin-bottom: 3vw;
+    z-index: 0; /* Place .chocobar behind other content */
+}

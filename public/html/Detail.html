@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <title>ChocoHome</title>
+    <!-- Required meta tags -->
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.3.0/font/bootstrap-icons.css">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="/CSS/L04.css">
+    <link rel="stylesheet" href="/CSS/Chocorune.css">
+    <link rel="stylesheet" href="/CSS/ChocoDetail.css">
+    
+    <script type="text/javascript"
+    src="https://cdn.jsdelivr.net/npm/bootstrap@5.2.1/dist/js/bootstrap.bundle.min.js"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
+</head>
+
+
+<body>
+    <header>
+        <div class="logo-container">
+            <a href="/html/homepage.html" title="Go to Homepage" class="logo" data-hveid="9">
+                <img class="lpic" src="/icon/logo.png" alt="Logo" height="50px" width="50px" aria-label="Home link" data-atf="1">
+                <i class="logo-icon" aria-hidden="true"></i>
+            </a>
+            <a href="" id="switch">
+                <svg width="64" height="64" viewBox="0 0 64 64" fill="none" xmlns="">
+                </svg>
+            </a>
+        </div>
+        <a class="name">
+            <h1><b>CHOCORUNE</b></h1>
+        </a>
+    </header>
+    <nav class="nav">
+        <div class ="topnav">
+        <a class="Home" href="/html/homepage.html">Home</a>
+        <a class="About" href="/html/About.html">About</a>
+        <a class="Menu" href="/html/Menu.html">Menu</a>
+        <a class = "Team" href="/html/Team.html">Team</a>
+        <a href="/html/Login.html" class="split-1"><img src="/icon/Sample_User_Icon.png" alt="Login"></a>
+        <a href="/html/search.html" class="split" id="searchLink"><img src="/icon/Search.png" alt="Search"></a>
+    </div>
+    </nav>
+    <div class="Det">
+        <% results.forEach(result => { %>
+        <div class ="Pic">
+            <img src="">
+            <div class = "Text">
+                <h1><%= result.productName %></h1>
+                <span class="fa fa-star checked"></span>
+                <span class="fa fa-star checked"></span>
+                <span class="fa fa-star checked"></span>
+                <span class="fa fa-star checked"></span>
+                <span class="fa fa-star checked"></span>
+                <h3><%= result.category %></h3>
+                <h3><%= result.price %></h3>
+            </div>
+        </div>
+        <% }); %>
+        <div class ='Deta'>
+            <h5>Amount</h5>
+            <button class="decrease-amount">-</button>
+            <span class="product-amount">1</span>
+            <button class="increase-amount">+</button>
+            <script src="/public/JS/Amount.js"></script>
+        </div>
+        <div class = "b">
+            <button class="Cart"><img src= "/public/icon/Cart.png" >Add to cart</button>
+            <button class="Buy"><img src= "/public/icon/Buy.png" >Buy</button>
+        </div>
+        <div class = "des">
+            <h2>Description</h2>
+            <h4><%= result.Description %></h4>
+        </div>
+        <div class = "review">
+            <h2>Reviews</h2>
+            <div class="user-review1">
+                <h4>user_review</h4>
+            </div>
+            <div class="user-review2">
+                <h4>user_review</h4>
+            </div> 
+            <div class="user-review3">
+                <h4>user_review</h4>
+            </div> 
+        <div class = "linese">
+        </div>
+        </div>
+    </div>
+    
+        </div>
+        <footer class="footer">
+            <div class="container">
+                <div class="row">
+                    <div class="footer-col">
+                        <h4>
+                            CHOCORUNE
+                        </h4>
+                        <div class="border">
+                        <p>
+                            ChocoRune Bakery offers a diverse range of <br> Belgian chocolate treats, baked goods, and <br> beverages, promising a delightful culinary <br> experience celebrating fine chocolate and <br> freshly baked goods.
+                        </p>
+                        </div>
+                    </div>
+                    <div class="footer-col">
+                        <div class="social-link">
+                        <a class=""><img src="/icon/facebook.png" alt="Facebook"></a>
+                        <a class=""><img src="/icon/X.png" alt="X"></i></a>
+                        <a class=""><img src="/icon/Instagram.webp" alt="Instagram"></i></a>
+                        <a class=""><img src="/icon/Tiktok.webp" alt="Tiktok"></a>
+                        </div>
+                    <div class ="footerNav">
+                        <a href="/html/homepage.html">Home</a>
+                        <a href="/html/About.html">About</a>
+                        <a href="/html/search.html">Search</a>
+                        <a href="/html/Team.html">Our Team</a>
+                    </div>
+                    </div>
+                </div>
+                <div class="copyright">Privacy Policy | Do Not Sell or Share My Personal Information | Terms & Conditions | Copyright © 2024 ChocoRune. All rights reserved.</div>
+            </div>
+        </footer>
+        </body>
+        </html>

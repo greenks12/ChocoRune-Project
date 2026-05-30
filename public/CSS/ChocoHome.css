@@ -1,0 +1,147 @@
+/* Slideshow container */
+.slideshow-container {
+    max-width: 125vw;
+    position: relative;
+    margin: auto;
+  }
+  
+  /* Hide the images by default */
+  .mySlides {
+    margin-top: 0.2vw;
+    display: none;
+  }
+  
+  /* Next & previous buttons */
+  .prev, .next {
+    cursor: pointer;
+    position: absolute;
+    top: 50%;
+    width: auto;
+    margin-top: -2vw;
+    padding: 1vw;
+    color: white;
+    font-weight: bold;
+    font-size: 1vw;
+    transition: 0.6s ease;
+    border-radius: 0 3vw 3vw 0;
+    user-select: none;
+  }
+  
+  /* Position the "next button" to the right */
+  .next {
+    right: 0;
+    border-radius: 3vw 0 0 3vw;
+  }
+  
+  /* On hover, add a black background color with a little bit see-through */
+  .prev:hover, .next:hover {
+    background-color: rgba(0,0,0,0.8);
+  }
+  
+  /* Caption text ถ้ามี Set ไว้แล้วจะใส่ก็ใส่แล้วแต่*/
+  .text {
+    color: #f2f2f2;
+    font-size: 1.5vw;
+    padding: 8vw 1.2vw;
+    position: absolute;
+    bottom: 8vw;
+    width: 100%;
+    text-align: center;
+  }
+  
+  /* Number text (1/3 etc) */
+  .numbertext {
+    color: #f2f2f2;
+    font-size: 1.2vw;
+    padding: 0.8vb 1.2vb;
+    position: absolute;
+    top: 0;
+  }
+  
+  /* The dots/bullets/indicators */
+  .dot {
+    cursor: pointer;
+    height: 0.8vw;
+    width: 0.8vw;
+    margin: 0.2vw;
+    margin-top: -2.4vw;
+    background-color: #bbb;
+    border-radius: 50%;
+    display: inline-block;
+    transition: background-color 0.8s ease;
+  }
+  
+  .active, .dot:hover {
+    background-color: #717171;
+  }
+  
+  .menu{
+    content: "";
+    clear: both;
+  }
+  
+  .smenu{
+    font-weight: bold;
+    margin-left: 9vw;
+    font-size: 1.6vw;
+    
+  }
+  
+  .spmenu {
+    margin-top: 2%;
+    float: left;
+    width: 22%;
+    margin-right: 0.8vw;
+    margin-left: -0.1vw;
+    
+  }
+  
+  .spmenu img{
+    width:2vw;
+    position: relative;
+  }
+  
+  .spmenu h4{
+    font-size: 1.3vw;
+  }
+  
+  .spmenu h6{
+    font-weight:600;
+    font-size: 1vw;
+  }
+  
+  .checked {
+    color: orange;
+  }
+
+  .button {
+    padding: 0.5vw 1vw;
+    font-size: 0.8vw;
+    font-weight:600;
+    text-align: center;
+    cursor: pointer;
+    outline: none;
+    color: #000000;
+    background-color: #D9D9D9;
+    border: none;
+    border-radius: 1.5vw;
+    margin-left: 44vw;
+    margin-right: 6vw;
+    margin-top:5vw;
+    margin-bottom: 2vw;
+  }
+
+  .button a {
+    text-decoration: none;
+    color: #000000;
+  }
+  
+  .button:hover {background-color: #535353}
+  
+  .button:active {
+    background-color: #d9d9d9bd;
+    transform: translateY(0.4vb);
+  }
+  .Home{
+    background-color: #ddd;
+}

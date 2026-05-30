@@ -1,0 +1,31 @@
+.row {
+    content: "";
+    clear: both;
+}
+
+.Team1 {
+    font-weight: bold;
+    font-size: 3vb;
+    margin-top: 9vb;
+}
+
+.team {
+    margin-top: 2%;
+    float: left;
+    width: 18.5%; /* Adjusted width to fit 5 images in a row */
+    margin-right: 1.5vb;
+    margin-bottom: 13.5vb;
+}
+
+.team h4 {
+    font-size: 2.5vb;
+}
+
+.team img {
+    width: 100%; /* Ensure images fill their container */
+}
+
+.Team{
+    background-color: #ddd;
+}
+

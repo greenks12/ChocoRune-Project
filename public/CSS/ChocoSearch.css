@@ -1,0 +1,116 @@
+.search-container {
+    display: flex; /* Use flexbox to align items */
+    padding-top: 25vb;
+    bottom: 0;
+    padding-bottom: 30vb;
+    padding-left: 50vb; /* Adjust the left padding */
+    padding-right: 30vb; /* Adjust the right padding */
+  }
+  
+  .hotcoco{
+      opacity: 25%;
+      margin: 0vb auto;
+      position: absolute;
+      top: 18vb;
+      right: 30vb;
+      z-index: 0; /* Place .chocobar behind other content */
+  }
+
+  .search-container input,
+  .search-container select {
+      margin: 5px;
+      padding: 5px;
+      width: calc(100% - 20px);
+      border: 3vb solid #ccc; /* Increase the border size */
+      border-radius: 0.3vb;
+      
+  }
+  .search-container label {
+    display: block;
+    margin-bottom: 5vb;
+    font-weight: bold;
+    
+  }
+  
+  /* Search container label */
+  .input-group label {
+    display: inline-block; /* Display in the same line */
+    vertical-align: middle; /* Align vertically */
+    width: auto; 
+    margin: 0.5vb;
+    font-size: 2vb;
+  }
+  
+  /* Search container select and input */
+  .input-group input {
+    display: inline-block; /* Display in the same line */
+    vertical-align: middle; /* Align vertically */
+    width: 30%;
+    height: 40%;
+    padding-bottom: 0.6vb;
+    padding-left: 1vb;
+    margin-right: 1vb;
+    border: 0.2vb solid #ccc;
+    border-radius: 3vb;
+    
+  }
+
+  .input-group input[type=text] {
+    margin-top: 1vb;
+    font-size: 1.425vb;
+    vertical-align: middle;
+  }
+  
+  /* Search container button */
+  #searchButton {
+    margin-top: 20vb;
+    padding: 0.8vb 3vb;
+    background-color: #282828;
+    color: #fff;
+    border: none;
+    border-radius: 3vb;
+    margin-left: 35vb;
+    cursor: pointer;
+  }
+  
+  /* Search container button hover */
+  #searchButton:hover {
+    background-color: #000;
+  }
+  
+  .input-group select {
+    display: inline-block; /* Display in the same line */
+    vertical-align: middle; /* Align vertically */
+    width: 28%; /* Adjust width as needed */
+    border: 0.1vb solid #ccc;
+    border-radius: 3vb;
+  }
+  
+  #clearButton{
+    padding: 0.9vb 3vb;
+    background-color: #575757;
+    color: #fff;
+    border: none;
+    border-radius: 3vb;
+    cursor: pointer;
+    margin-left: 1.5vb;
+    margin-top: 1.3vb;
+  }
+  
+  #clearButton:hover {
+    background-color: #000;
+  }
+  
+  #searchButton,
+  #clearButton {
+    display: inline-block;
+    vertical-align: middle; /* Align vertically */
+    margin-top: 20vb;
+    font-size: 2vb;
+    margin-bottom: -20vb;
+  }
+  
+  #searchButton img{
+    width: 1.5vb;
+    margin-right: 0.5vb;
+  }

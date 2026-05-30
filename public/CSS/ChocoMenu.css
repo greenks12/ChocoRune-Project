@@ -1,0 +1,78 @@
+.row1{
+    content: "";
+    clear: both;
+  }
+  
+  .row2{
+    content: "";
+    clear: both;
+  }
+  .row3{
+    content: "";
+    clear: both;
+  }
+
+  .row4{
+    content: "";
+    clear: both;
+  }
+
+  
+  .row5{
+    content: "";
+    clear: both;
+  }
+
+  .smenu{
+    font-weight: bold;
+    margin-left: 10vw;
+    font-size: 1.2vw;
+    margin-top: 0.1vw;
+    
+  }
+  
+  .spmenu {
+    margin-top: 2%;
+    float: left;
+    width: 20%;
+    margin-right: 1.3vw;
+    margin-left: 0.8vw;
+    
+  }
+
+  .category{
+    margin-top: 3vw;
+    margin-left: 1.454vw;
+    font-weight: bold;
+    font-size: 1.5vw;
+  }
+
+  .spmenu h5{
+    margin-right:0.1vw;
+  }
+    
+  .spmenu h4{
+    font-size: 2.5vb;
+  }
+  
+  .spmenu h6{
+    font-weight:600;
+    font-size: 1.8vb;
+  }
+  
+  .checked {
+    color: orange;
+  }
+
+  h5{
+    display: inline-block;
+    margin-left: 12vb;
+  }
+
+  .spmenu span{
+    margin-top: 0.1vw;
+  }
+
+  .Menu{
+    background-color: #ddd;
+}

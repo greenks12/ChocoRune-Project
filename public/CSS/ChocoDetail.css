@@ -1,0 +1,164 @@
+.Text h1{
+    margin-left: 100vb;
+}
+.Text h3{
+    margin-left: 102.3vb;
+}
+
+.checked {
+    color: orange;
+  }
+
+  .Text span{
+    display: inline;
+    align-items: center; /* Align items vertically */
+    margin-left: 102.3vb;
+    margin-right: -102.3vb;
+}
+
+.Det .Deta {
+    display: flex; /* Use flexbox for layout */
+    align-items: center; /* Align items vertically */
+}
+
+.Det .amount-controls {
+    margin-left: 102.3vb;
+    margin-right: 1rem; /* Adjust the margin between the buttons and the 'Amount' text */
+}
+
+.Det .amount-controls button {
+    margin-left: 50vb;
+}
+
+.Det button[class=decrease-amount] {
+    margin-right:2.1vb;
+    background-color: #ddd;
+    font-size: 1.8vb;
+    cursor: pointer; 
+}
+
+.Det button[class=increase-amount] {
+    margin-left:2.1vb;
+    background-color: #ddd;
+    font-size: 1.8vb;
+    cursor: pointer; 
+}
+
+.Det button.increase-amount:hover {
+    background-color: #000000; 
+    color: white;
+}
+
+.Det button.decrease-amount:hover {
+    background-color: #000000; 
+    color: white;
+}
+
+.Det .Deta h5 {
+    margin-left: 102.3vb; /* Adjust the margin as needed */
+    margin-right:3vb;
+    white-space: nowrap; /* Prevent wrapping */
+    font-size:2.1vb;
+}
+
+button {
+    border: none;
+}
+
+
+.Det button.Cart{
+    display: inline-block;
+    margin-left: 102.3vb;
+    background-color: #D9D9D9;
+    font-size: 16px; 
+    margin-bottom: 6px; 
+    height: 40px; 
+    font-weight: bold; /*to make font bold */
+    cursor: pointer; /* change cursor mouse to be clicker */
+}
+
+.Det button.Buy {
+    display: inline-block;
+    margin-left: 1vb;
+    margin-right: 10px; 
+    background-color: #D9D9D9;
+    font-size: 16px; 
+    margin-bottom: 6px; 
+    height: 40px; 
+    font-weight: bold; /*to make font bold */
+    cursor: pointer; /* change cursor mouse to be clicker */
+}
+
+.Det button.Cart:hover {
+    background-color: #6e6e6e;
+}
+
+.Det button.Buy:hover {
+    background-color: #474747;
+}
+
+.Det button.Buy{
+    color: white;
+    background-color: #202020;
+}
+
+b{
+    margin-left:10vb;
+}
+
+.Cart img{
+    width: 2.5vb;
+    margin-right:1vb;
+}
+
+.Buy img{
+    width: 2.5vb;
+    margin-right:1vb;
+}
+
+.user-review1 {
+    border: 1px solid #ccc;
+    margin-bottom: 10px;
+    margin-left: 10vb;
+    padding-right: 45vb; 
+    padding-bottom: 10vb; 
+    background-color: #E6E5E5;
+    display: inline-block; 
+}
+.user-review2 {
+    border: 1px solid #ccc;
+    margin-bottom: 10px;
+    margin-left: 3vb;
+    padding-right: 45vb; 
+    padding-bottom: 10vb; 
+    background-color: #E6E5E5;
+    display: inline-block; 
+}
+
+.user-review3 {
+    border: 1px solid #ccc;
+    margin-bottom: 10px;
+    margin-left: 3vb;
+    padding-right: 45vb; 
+    padding-bottom: 10vb; 
+    background-color: #E6E5E5;
+    display: inline-block; 
+}
+
+.Det h2{
+    margin-left: 10vb;
+}
+
+.review h4{
+    margin-left:1vb;
+}
+
+.des h4{
+    margin-left:10vb;
+}
+
+.linese{
+    margin-top: 10vb;
+    border: 1px solid #ccc;
+    margin-bottom: 10vb;
+}

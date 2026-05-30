@@ -1,0 +1,35 @@
+.search-bar img {
+    display: inline-block;
+    width: 1.3vw;
+    margin-left: 1vw;
+    margin-top: 3vw;
+    padding: 0.5vw;
+    padding-right: 18vw;
+    background-color: #EFEFEF;
+    border-radius: 1vw;
+    box-shadow: 0 0.2vw 0.2vw 0 rgba(0,0,0,.2);
+}
+
+.account img {
+    display: inline-block;
+    width: 2.2vw;
+    margin-left: 38vw;
+    margin-top: 1vw;
+}
+
+.search-bar,.account {
+    display: inline-block;
+}
+
+.account h4{
+    display: inline-block;
+    font-size: 1.1vw;
+}
+
+.Add{
+    padding: 0.5vw;
+    padding-right: 18vw;
+    text-decoration: none;
+    color: black;
+    background-color: #EBEBEB;
+}
